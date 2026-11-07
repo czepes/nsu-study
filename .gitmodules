@@ -1,0 +1,3 @@
+[submodule "mtv/syntax-analyzer"]
+	path = mtv/syntax-analyzer
+	url = https://github.com/czepes/syntax-analyzer
