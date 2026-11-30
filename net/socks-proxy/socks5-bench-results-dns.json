@@ -1,0 +1,101 @@
+{
+  "run": {
+    "domain": "socks5.fit.ippolitov.me",
+    "id": "5cd8ee64fb3cb23c8ea5cb6d",
+    "resolver": "151.248.113.22:45379"
+  },
+  "records": [
+    {
+      "name": "Binary download",
+      "key": "integrity",
+      "started": "2026-11-30T12:17:20.712Z",
+      "result": "pass",
+      "detail": "4,194,304 bytes verified · 2.6 Mbit/s"
+    },
+    {
+      "name": "Binary upload / slow reader",
+      "key": "upload",
+      "started": "2026-11-30T12:17:33.683Z",
+      "result": "pass",
+      "detail": "2,097,152 bytes verified · 3.99 s"
+    },
+    {
+      "name": "Concurrent resources",
+      "key": "concurrency",
+      "started": "2026-11-30T12:17:37.735Z",
+      "result": "pass",
+      "detail": "48 verified resources / 6 workers · 6962 ms total · p95 2213 ms"
+    },
+    {
+      "name": "Bidirectional WebSocket",
+      "key": "duplex",
+      "started": "2026-11-30T12:17:44.777Z",
+      "result": "pass",
+      "detail": "30 binary echoes and 31 independent server messages"
+    },
+    {
+      "name": "Idle then resume",
+      "key": "idle",
+      "started": "2026-11-30T12:17:48.181Z",
+      "result": "pass",
+      "detail": "30 binary echoes and 32 independent server messages after 5 s idle"
+    },
+    {
+      "name": "Slow stream + foreground traffic",
+      "key": "slow",
+      "started": "2026-11-30T12:17:56.588Z",
+      "result": "pass",
+      "detail": "Foreground completed in 56 ms while the slow transfer was pending; both hashes verified. Buffering may affect timing."
+    },
+    {
+      "name": "Cancel, disconnect, recover",
+      "key": "cancel",
+      "started": "2026-11-30T12:17:59.116Z",
+      "result": "pass",
+      "detail": "Five cancellations and a server disconnect followed by a verified successful request."
+    },
+    {
+      "name": "DNS · ok",
+      "key": "dns",
+      "started": "2026-11-30T12:18:13.712Z",
+      "result": "pass",
+      "detail": "Browser loaded; 1 DNS queries, 1 replies. Foreground latency: 54, 68, 65 ms. Counts may include browser retries."
+    },
+    {
+      "name": "DNS · drop1",
+      "key": "dns",
+      "started": "2026-11-30T12:18:15.569Z",
+      "result": "pass",
+      "detail": "Browser loaded; 3 DNS queries, 2 replies. Foreground latency: 66, 56, 67 ms. Counts may include browser retries."
+    },
+    {
+      "name": "DNS · drop2",
+      "key": "dns",
+      "started": "2026-11-30T12:18:17.391Z",
+      "result": "pass",
+      "detail": "Browser loaded; 4 DNS queries, 2 replies. Foreground latency: 63, 62, 72 ms. Counts may include browser retries."
+    },
+    {
+      "name": "DNS · silent",
+      "key": "dns",
+      "started": "2026-11-30T12:18:19.212Z",
+      "result": "inconclusive",
+      "detail": "Browser failed; 12 DNS queries, 0 replies. Foreground latency: 65, 64, 65 ms. Counts may include browser retries. Verify retry intervals and total attempts against your proxy logs; browser retries are ambiguous."
+    },
+    {
+      "name": "DNS · nx",
+      "key": "dns",
+      "started": "2026-11-30T12:18:25.892Z",
+      "result": "pass",
+      "detail": "Browser failed; 2 DNS queries, 2 replies. Foreground latency: 69, 65, 63 ms. Counts may include browser retries."
+    },
+    {
+      "name": "DNS · tc",
+      "key": "dns",
+      "started": "2026-11-30T12:18:27.716Z",
+      "result": "pass",
+      "detail": "Browser failed; 2 DNS queries, 2 replies. Foreground latency: 66, 64, 62 ms. Counts may include browser retries."
+    }
+  ],
+  "observations": "{\n  \"drop1\": {\n    \"queries\": 3,\n    \"answered\": 2,\n    \"queryOffsetsMs\": [\n      0,\n      251,\n      1001\n    ]\n  },\n  \"drop2\": {\n    \"queries\": 4,\n    \"answered\": 2,\n    \"queryOffsetsMs\": [\n      0,\n      250,\n      1000,\n      1251\n    ]\n  },\n  \"nx\": {\n    \"queries\": 2,\n    \"answered\": 2,\n    \"queryOffsetsMs\": [\n      0,\n      51\n    ]\n  },\n  \"ok\": {\n    \"queries\": 1,\n    \"answered\": 1,\n    \"queryOffsetsMs\": [\n      0\n    ]\n  },\n  \"silent\": {\n    \"queries\": 12,\n    \"answered\": 0,\n    \"queryOffsetsMs\": [\n      0,\n      250,\n      1013,\n      1252,\n      2002,\n      2252,\n      3254,\n      3504,\n      4255,\n      4505,\n      5256,\n      5506\n    ]\n  },\n  \"tc\": {\n    \"queries\": 2,\n    \"answered\": 2,\n    \"queryOffsetsMs\": [\n      0,\n      62\n    ]\n  }\n}"
+}

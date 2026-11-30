@@ -1,0 +1,59 @@
+{
+  "run": {
+    "domain": "socks5.fit.ippolitov.me",
+    "id": "c13ddd1b7132cb03a87aed46",
+    "resolver": "151.248.113.22:45379"
+  },
+  "records": [
+    {
+      "name": "Binary download",
+      "key": "integrity",
+      "started": "2026-11-30T12:17:20.712Z",
+      "result": "pass",
+      "detail": "4,194,304 bytes verified · 2.6 Mbit/s"
+    },
+    {
+      "name": "Binary upload / slow reader",
+      "key": "upload",
+      "started": "2026-11-30T12:17:33.683Z",
+      "result": "pass",
+      "detail": "2,097,152 bytes verified · 3.99 s"
+    },
+    {
+      "name": "Concurrent resources",
+      "key": "concurrency",
+      "started": "2026-11-30T12:17:37.735Z",
+      "result": "pass",
+      "detail": "48 verified resources / 6 workers · 6962 ms total · p95 2213 ms"
+    },
+    {
+      "name": "Bidirectional WebSocket",
+      "key": "duplex",
+      "started": "2026-11-30T12:17:44.777Z",
+      "result": "pass",
+      "detail": "30 binary echoes and 31 independent server messages"
+    },
+    {
+      "name": "Idle then resume",
+      "key": "idle",
+      "started": "2026-11-30T12:17:48.181Z",
+      "result": "pass",
+      "detail": "30 binary echoes and 32 independent server messages after 5 s idle"
+    },
+    {
+      "name": "Slow stream + foreground traffic",
+      "key": "slow",
+      "started": "2026-11-30T12:17:56.588Z",
+      "result": "pass",
+      "detail": "Foreground completed in 56 ms while the slow transfer was pending; both hashes verified. Buffering may affect timing."
+    },
+    {
+      "name": "Cancel, disconnect, recover",
+      "key": "cancel",
+      "started": "2026-11-30T12:17:59.116Z",
+      "result": "pass",
+      "detail": "Five cancellations and a server disconnect followed by a verified successful request."
+    }
+  ],
+  "observations": "No queries yet."
+}

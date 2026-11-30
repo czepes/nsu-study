@@ -1,0 +1,154 @@
++0ms INFO event=listening address=0.0.0.0:1080 resolver=151.248.113.22:45379
++4534ms INFO conn=0 event=accepted peer=127.0.0.1:37614
++4534ms INFO conn=0 event=dns_start query=1 name="socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++4535ms INFO conn=0 event=dns_send query=1 attempt=1/3
++4596ms INFO conn=0 event=dns_answer query=1 address=Some(151.248.113.22) rcode=0 truncated=false
++4596ms INFO conn=0 event=connecting remote=151.248.113.22:443
++4658ms INFO conn=0 event=connected remote=151.248.113.22:443
++12175ms INFO conn=1 event=accepted peer=127.0.0.1:48034
++12175ms INFO conn=1 event=dns_start query=2 name="push.services.mozilla.com" resolver=151.248.113.22:45379
++12175ms INFO conn=1 event=dns_send query=2 attempt=1/3
++12288ms INFO conn=1 event=dns_answer query=2 address=Some(34.107.243.93) rcode=0 truncated=false
++12288ms INFO conn=1 event=connecting remote=34.107.243.93:443
++12425ms INFO conn=2 event=accepted peer=127.0.0.1:48044
++12425ms INFO conn=2 event=dns_start query=3 name="push.services.mozilla.com" resolver=151.248.113.22:45379
++12425ms INFO conn=2 event=dns_send query=3 attempt=1/3
++12445ms INFO conn=1 event=connected remote=34.107.243.93:443
++12811ms INFO conn=3 event=accepted peer=127.0.0.1:48050
++12811ms INFO conn=3 event=dns_start query=4 name="push.services.mozilla.com" resolver=151.248.113.22:45379
++12811ms INFO conn=3 event=dns_send query=4 attempt=1/3
++12910ms INFO conn=3 event=dns_answer query=4 address=Some(34.107.243.93) rcode=0 truncated=false
++12910ms INFO conn=3 event=connecting remote=34.107.243.93:443
++13061ms INFO conn=4 event=accepted peer=127.0.0.1:48062
++13061ms INFO conn=4 event=dns_start query=5 name="push.services.mozilla.com" resolver=151.248.113.22:45379
++13061ms INFO conn=4 event=dns_send query=5 attempt=1/3
++13142ms INFO conn=3 event=connected remote=34.107.243.93:443
++13161ms INFO conn=4 event=dns_answer query=5 address=Some(34.107.243.93) rcode=0 truncated=false
++13161ms INFO conn=4 event=connecting remote=34.107.243.93:443
++13426ms INFO conn=2 event=dns_send query=3 attempt=2/3
++13431ms INFO conn=4 event=connected remote=34.107.243.93:443
++13531ms INFO conn=2 event=dns_answer query=3 address=Some(34.107.243.93) rcode=0 truncated=false
++13531ms INFO conn=2 event=connecting remote=34.107.243.93:443
++13765ms INFO conn=2 event=connected remote=34.107.243.93:443
++13932ms INFO conn=4 event=closed reason=finished
++13978ms WARN conn=2 event=closed reason=io_error error=Os { code: 107, kind: NotConnected, message: "Transport endpoint is not connected" }
++68250ms INFO conn=5 event=accepted peer=127.0.0.1:43502
++68250ms INFO conn=5 event=dns_start query=6 name="socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++68250ms INFO conn=5 event=dns_send query=6 attempt=1/3
++68500ms INFO conn=6 event=accepted peer=127.0.0.1:43514
++68501ms INFO conn=6 event=dns_start query=7 name="socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++68501ms INFO conn=6 event=dns_send query=7 attempt=1/3
++68560ms INFO conn=6 event=dns_answer query=7 address=Some(151.248.113.22) rcode=0 truncated=false
++68560ms INFO conn=6 event=connecting remote=151.248.113.22:443
++68621ms INFO conn=6 event=connected remote=151.248.113.22:443
++69250ms INFO conn=5 event=dns_send query=6 attempt=2/3
++69309ms INFO conn=5 event=dns_answer query=6 address=Some(151.248.113.22) rcode=0 truncated=false
++69309ms INFO conn=5 event=connecting remote=151.248.113.22:443
++69365ms INFO conn=5 event=connected remote=151.248.113.22:443
++69478ms WARN conn=5 event=closed reason=io_error error=Os { code: 107, kind: NotConnected, message: "Transport endpoint is not connected" }
++88360ms INFO conn=7 event=accepted peer=127.0.0.1:40646
++88360ms INFO conn=7 event=dns_start query=8 name="socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++88360ms INFO conn=7 event=dns_send query=8 attempt=1/3
++88410ms INFO conn=6 event=closed reason=finished
++88423ms INFO conn=7 event=dns_answer query=8 address=Some(151.248.113.22) rcode=0 truncated=false
++88423ms INFO conn=7 event=connecting remote=151.248.113.22:443
++88487ms INFO conn=7 event=connected remote=151.248.113.22:443
++97697ms INFO conn=7 event=closed reason=finished
++116172ms INFO conn=8 event=accepted peer=127.0.0.1:53122
++116173ms INFO conn=8 event=dns_start query=9 name="ok-2e4535409013bdfa09f0b5a0.socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++116173ms INFO conn=8 event=dns_send query=9 attempt=1/3
++116237ms INFO conn=8 event=dns_answer query=9 address=Some(151.248.113.22) rcode=0 truncated=false
++116237ms INFO conn=8 event=connecting remote=151.248.113.22:443
++116298ms INFO conn=8 event=connected remote=151.248.113.22:443
++118266ms INFO conn=9 event=accepted peer=127.0.0.1:53126
++118266ms INFO conn=9 event=dns_start query=10 name="drop1-2e4535409013bdfa09f0b5a0.socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++118267ms INFO conn=9 event=dns_send query=10 attempt=1/3
++118516ms INFO conn=10 event=accepted peer=127.0.0.1:53140
++118517ms INFO conn=10 event=dns_start query=11 name="drop1-2e4535409013bdfa09f0b5a0.socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++118517ms INFO conn=10 event=dns_send query=11 attempt=1/3
++118575ms INFO conn=10 event=dns_answer query=11 address=Some(151.248.113.22) rcode=0 truncated=false
++118575ms INFO conn=10 event=connecting remote=151.248.113.22:443
++118635ms INFO conn=10 event=connected remote=151.248.113.22:443
++119267ms INFO conn=9 event=dns_send query=10 attempt=2/3
++119323ms INFO conn=9 event=dns_answer query=10 address=Some(151.248.113.22) rcode=0 truncated=false
++119323ms INFO conn=9 event=connecting remote=151.248.113.22:443
++119384ms INFO conn=9 event=connected remote=151.248.113.22:443
++119444ms WARN conn=9 event=closed reason=io_error error=Os { code: 107, kind: NotConnected, message: "Transport endpoint is not connected" }
++120160ms INFO conn=11 event=accepted peer=127.0.0.1:53156
++120160ms INFO conn=11 event=dns_start query=12 name="drop2-2e4535409013bdfa09f0b5a0.socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++120160ms INFO conn=11 event=dns_send query=12 attempt=1/3
++120427ms INFO conn=12 event=accepted peer=127.0.0.1:53160
++120427ms INFO conn=12 event=dns_start query=13 name="drop2-2e4535409013bdfa09f0b5a0.socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++120427ms INFO conn=12 event=dns_send query=13 attempt=1/3
++121161ms INFO conn=11 event=dns_send query=12 attempt=2/3
++121220ms INFO conn=11 event=dns_answer query=12 address=Some(151.248.113.22) rcode=0 truncated=false
++121220ms INFO conn=11 event=connecting remote=151.248.113.22:443
++121279ms INFO conn=11 event=connected remote=151.248.113.22:443
++121428ms INFO conn=12 event=dns_send query=13 attempt=2/3
++121486ms INFO conn=12 event=dns_answer query=13 address=Some(151.248.113.22) rcode=0 truncated=false
++121486ms INFO conn=12 event=connecting remote=151.248.113.22:443
++121541ms INFO conn=12 event=connected remote=151.248.113.22:443
++121592ms WARN conn=12 event=closed reason=io_error error=Os { code: 107, kind: NotConnected, message: "Transport endpoint is not connected" }
++121970ms INFO conn=13 event=accepted peer=127.0.0.1:53170
++121970ms INFO conn=13 event=dns_start query=14 name="silent-2e4535409013bdfa09f0b5a0.socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++121970ms INFO conn=13 event=dns_send query=14 attempt=1/3
++122220ms INFO conn=14 event=accepted peer=127.0.0.1:53186
++122220ms INFO conn=14 event=dns_start query=15 name="silent-2e4535409013bdfa09f0b5a0.socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++122221ms INFO conn=14 event=dns_send query=15 attempt=1/3
++122971ms INFO conn=13 event=dns_send query=14 attempt=2/3
++123221ms INFO conn=14 event=dns_send query=15 attempt=2/3
++123972ms INFO conn=13 event=dns_send query=14 attempt=3/3
++124222ms INFO conn=14 event=dns_send query=15 attempt=3/3
++124973ms WARN conn=13 event=dns_timeout query=14 attempts=3
++124973ms WARN conn=13 event=request_failed rep=04
++124973ms INFO conn=13 event=closed reason=finished
++125223ms WARN conn=14 event=dns_timeout query=15 attempts=3
++125223ms WARN conn=14 event=request_failed rep=04
++125223ms INFO conn=14 event=closed reason=finished
++125224ms INFO conn=15 event=accepted peer=127.0.0.1:50932
++125224ms INFO conn=15 event=dns_start query=16 name="silent-2e4535409013bdfa09f0b5a0.socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++125224ms INFO conn=15 event=dns_send query=16 attempt=1/3
++125474ms INFO conn=16 event=accepted peer=127.0.0.1:50938
++125474ms INFO conn=16 event=dns_start query=17 name="silent-2e4535409013bdfa09f0b5a0.socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++125474ms INFO conn=16 event=dns_send query=17 attempt=1/3
++126225ms INFO conn=15 event=dns_send query=16 attempt=2/3
++126475ms INFO conn=16 event=dns_send query=17 attempt=2/3
++127226ms INFO conn=15 event=dns_send query=16 attempt=3/3
++127476ms INFO conn=16 event=dns_send query=17 attempt=3/3
++128227ms WARN conn=15 event=dns_timeout query=16 attempts=3
++128227ms WARN conn=15 event=request_failed rep=04
++128227ms INFO conn=15 event=closed reason=finished
++128477ms WARN conn=16 event=dns_timeout query=17 attempts=3
++128477ms WARN conn=16 event=request_failed rep=04
++128477ms INFO conn=16 event=closed reason=finished
++128656ms INFO conn=17 event=accepted peer=127.0.0.1:50946
++128657ms INFO conn=17 event=dns_start query=18 name="nx-2e4535409013bdfa09f0b5a0.socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++128657ms INFO conn=17 event=dns_send query=18 attempt=1/3
++128716ms INFO conn=17 event=dns_answer query=18 address=None rcode=3 truncated=false
++128716ms WARN conn=17 event=request_failed rep=04
++128716ms INFO conn=17 event=closed reason=finished
++128716ms INFO conn=18 event=accepted peer=127.0.0.1:50952
++128717ms INFO conn=18 event=dns_start query=19 name="nx-2e4535409013bdfa09f0b5a0.socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++128717ms INFO conn=18 event=dns_send query=19 attempt=1/3
++128996ms INFO conn=19 event=accepted peer=127.0.0.1:50960
++128997ms INFO conn=19 event=dns_start query=20 name="nx-2e4535409013bdfa09f0b5a0.socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++128997ms INFO conn=19 event=dns_send query=20 attempt=1/3
++129055ms INFO conn=19 event=dns_answer query=20 address=None rcode=3 truncated=false
++129055ms WARN conn=19 event=request_failed rep=04
++129055ms INFO conn=19 event=closed reason=finished
++129717ms INFO conn=18 event=dns_send query=19 attempt=2/3
++129776ms INFO conn=18 event=dns_answer query=19 address=None rcode=3 truncated=false
++129776ms WARN conn=18 event=request_failed rep=04
++129776ms INFO conn=18 event=closed reason=finished
++130930ms INFO conn=20 event=accepted peer=127.0.0.1:50966
++130931ms INFO conn=20 event=dns_start query=21 name="tc-2e4535409013bdfa09f0b5a0.socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++130931ms INFO conn=20 event=dns_send query=21 attempt=1/3
++130989ms INFO conn=20 event=dns_answer query=21 address=None rcode=0 truncated=true
++130989ms WARN conn=20 event=request_failed rep=04
++130989ms INFO conn=20 event=closed reason=finished
++130990ms INFO conn=21 event=accepted peer=127.0.0.1:50978
++130990ms INFO conn=21 event=dns_start query=22 name="tc-2e4535409013bdfa09f0b5a0.socks5.fit.ippolitov.me" resolver=151.248.113.22:45379
++130990ms INFO conn=21 event=dns_send query=22 attempt=1/3
++131048ms INFO conn=21 event=dns_answer query=22 address=None rcode=0 truncated=true
++131048ms WARN conn=21 event=request_failed rep=04
++131048ms INFO conn=21 event=closed reason=finished
